@@ -4,6 +4,8 @@
 
 Шаблон помогает начать проект так, чтобы требования, ограничения, архитектурные решения, workflow фич и правила работы агентов были зафиксированы в файлах репозитория, а не только в чате.
 
+Maintainer: Kirill Belousov (`cyrmax`) <cyrmax@internet.ru>
+
 ## Для чего этот шаблон
 
 - зафиксировать обязательную точку входа для агентов: `AGENTS.md`;
@@ -69,3 +71,9 @@ python tools/validate-docs.py --mode project
 ## История изменений
 
 Отдельный changelog в шаблоне не ведется. История изменений хранится в Git.
+
+## Лицензия и attribution
+
+Этот шаблон распространяется под [MIT License](LICENSE).
+
+Файл `docs/instruction-gentleman-v7.7.2-ultimate.md` взят из репозитория [Loc-ID/instruction-gentleman](https://github.com/Loc-ID/instruction-gentleman) с коммита `28438ff96acf33325ae2aa023d5b780fdd171bd0` и сохраняет исходную MIT-лицензию. Подробности: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -13,7 +13,9 @@ For this reusable template:
 - Operator-facing template documentation and workflow instructions are Russian by default.
 - The product interface language is not fixed by the template. UI text, CLI output, API messages, logs, errors, and code-level user messages must be defined by the concrete project.
 - The repository is intended for Git-based hosting, template, fork, clone, or import workflows across GitHub, GitLab, Gitea, Forgejo, Codeberg, Bitbucket, Azure DevOps, and similar platforms.
+- The template license is MIT.
 - The template does not maintain a separate changelog; Git history is the change record.
+- Third-party notices for imported material are recorded in `THIRD_PARTY_NOTICES.md`.
 
 When a concrete project is created, replace these defaults only where project requirements differ.
 

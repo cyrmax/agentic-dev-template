@@ -18,7 +18,9 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 REQUIRED_FILES = [
     "AGENTS.md",
+    "LICENSE",
     "README.md",
+    "THIRD_PARTY_NOTICES.md",
     "docs/instruction-gentleman-v7.7.2-ultimate.md",
     "docs/instruction-core-immutability.md",
     "docs/project-spec.md",
@@ -32,6 +34,7 @@ REQUIRED_FILES = [
     "docs/features/README.md",
     "docs/features/TEMPLATE.md",
     "docs/features/MINI-TEMPLATE.md",
+    "licenses/instruction-gentleman-MIT.txt",
 ]
 
 PROTECTED_CORE = Path("docs/instruction-gentleman-v7.7.2-ultimate.md")

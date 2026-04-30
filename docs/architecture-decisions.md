@@ -118,6 +118,17 @@ Template-level decisions are accepted below. Project-specific architecture decis
 - Alternatives considered: Optimizing the template for one forge; rejected because portability is a core use case.
 - Follow-up work: Add provider-specific notes only when they materially affect adoption.
 
+### ADR-0007 Template License Is MIT
+
+- ID: `ADR-0007`
+- Status: `accepted`
+- Date: `2026-04-30`
+- Context: The template is intended to be copied, modified, and used in public, private, commercial, and internal repositories.
+- Decision: License this repository under MIT and preserve third-party MIT attribution for the imported Instruction Gentleman core.
+- Consequences: Downstream projects can reuse the template with minimal licensing friction while keeping required copyright and license notices.
+- Alternatives considered: Apache-2.0; rejected as unnecessary for this template because the simpler MIT terms fit the intended copying workflow.
+- Follow-up work: Keep `LICENSE`, `THIRD_PARTY_NOTICES.md`, and `licenses/instruction-gentleman-MIT.txt` current if imported material changes.
+
 ## Rejected Directions
 
 No project-specific directions are rejected yet.
