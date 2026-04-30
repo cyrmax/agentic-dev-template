@@ -29,13 +29,16 @@ It should not feel:
 ## Audience And Context
 
 - Primary users or operators: `[PRIMARY_USERS_OR_OPERATORS]`
-- Primary language for user-facing communication: `[PRIMARY_INTERFACE_LANGUAGE]`
+- Template operator-facing language: `Russian`
+- Primary language for product user-facing communication: `[PRIMARY_INTERFACE_LANGUAGE]`
 - Accessibility requirements: `[ACCESSIBILITY_REQUIREMENTS]`
 - Relevant assistive technologies: `[ASSISTIVE_TECHNOLOGIES]`
 - Environmental constraints: `[ENVIRONMENTAL_CONSTRAINTS]`
 - Skill level assumptions: `[SKILL_LEVEL_ASSUMPTIONS]`
 
 If these are unknown and the answer would affect UX, wording, navigation, API behavior, or supportability, agents must ask before implementing.
+
+Template documentation is Russian by default because the expected operator environment is Russian-speaking. This does not force the concrete product's UI, CLI, API messages, logs, errors, or code-level user messages to be Russian. Record the product language decision explicitly for each instantiated project.
 
 ## Accessibility Principles
 

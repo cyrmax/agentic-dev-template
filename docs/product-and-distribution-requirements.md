@@ -6,6 +6,17 @@ This document captures product, localization, deployment, packaging, distributio
 
 Replace placeholders when this template is deployed into a real project. If any requirement is unknown and materially affects implementation, agents must ask a clarifying question and document the answer here.
 
+## Template-Level Defaults
+
+For this reusable template:
+
+- Operator-facing template documentation and workflow instructions are Russian by default.
+- The product interface language is not fixed by the template. UI text, CLI output, API messages, logs, errors, and code-level user messages must be defined by the concrete project.
+- The repository is intended for Git-based hosting, template, fork, clone, or import workflows across GitHub, GitLab, Gitea, Forgejo, Codeberg, Bitbucket, Azure DevOps, and similar platforms.
+- The template does not maintain a separate changelog; Git history is the change record.
+
+When a concrete project is created, replace these defaults only where project requirements differ.
+
 ## Product Baseline
 
 - Product or system name: `[PROJECT_NAME]`
@@ -24,13 +35,14 @@ If these assumptions change later, repository documents must be updated explicit
 
 Record the languages, regions, formats, and terminology rules that matter.
 
-- Primary language: `[PRIMARY_LANGUAGE]`
+- Template operator language: `Russian`
+- Primary product/interface language: `[PRIMARY_LANGUAGE]`
 - Additional languages: `[ADDITIONAL_LANGUAGES]`
 - Locale-sensitive formats: `[DATES_NUMBERS_CURRENCY_UNITS]`
 - Terminology constraints: `[TERMINOLOGY_CONSTRAINTS]`
 - Content ownership: `[WHO_APPROVES_COPY_OR_CONTENT]`
 
-Agents should not overbuild localization infrastructure before real needs are documented, but they also should not hardcode language, region, or units in places that are likely to change.
+Agents should not overbuild localization infrastructure before real needs are documented, but they also should not hardcode product language, region, or units in places that are likely to change.
 
 ## Platform And Environment Scope
 

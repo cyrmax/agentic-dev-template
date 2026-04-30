@@ -13,7 +13,8 @@ Accepted approach:
 - store features in `docs/features/`
 - use one Markdown file per feature
 - keep each feature independently reviewable
-- use `TEMPLATE.md` as the starting point
+- use `TEMPLATE.md` as the starting point for substantial features
+- use `MINI-TEMPLATE.md` for small, low-risk changes where the full template would add unnecessary ceremony
 
 Rejected default approach:
 
@@ -47,6 +48,7 @@ Current feature cards:
 Each feature file should be based on:
 
 - `docs/features/TEMPLATE.md`
+- `docs/features/MINI-TEMPLATE.md`
 
 Agents should copy the template and replace placeholders rather than inventing ad hoc formats.
 

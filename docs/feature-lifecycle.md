@@ -188,6 +188,8 @@ Default pattern:
 - one feature per file
 - stable feature ID in the filename
 - repository template used for consistency
+- use `docs/features/MINI-TEMPLATE.md` for small, low-risk changes where the full template is unnecessary
+- use `docs/features/TEMPLATE.md` for substantial, cross-cutting, UX-sensitive, security-sensitive, API, hardware, deployment, or data-model changes
 
 The repository should not default to one giant backlog file unless the user explicitly requests that format later.
 

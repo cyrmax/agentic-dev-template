@@ -10,7 +10,8 @@ If the project does not use native dependencies, keep this file and state that e
 
 Current project-specific native dependency status:
 
-- `[none | unknown | list dependencies below]`
+- Template repository status: `none`
+- Instantiated project status: `[none | unknown | list dependencies below]`
 
 Agents must not assume native binaries, headers, firmware blobs, SDKs, drivers, or platform tools are present unless they are documented here or discoverable in the repository.
 

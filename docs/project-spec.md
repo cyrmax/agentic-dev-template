@@ -6,6 +6,27 @@ This document is the project-specific product or system specification. In a new 
 
 If a placeholder is still unresolved and would materially affect design, agents must ask a clarifying question and record the answer here.
 
+## Repository Mode
+
+Current mode:
+
+- `template`
+
+Mode meanings:
+
+- `template`: this repository is still a reusable documentation template. Placeholders are expected and should remain where only a downstream project can provide the real value.
+- `project`: this repository has been created from the template for a concrete project. Critical placeholders must be replaced with real facts before behavior-changing implementation begins.
+
+To switch to `project` mode, replace the current mode above, fill the minimum project identity and operating constraints, and update related documents so future agents do not depend on chat history.
+
+## Initial Requirements Source
+
+When a new project starts from this template:
+
+- If root-level `SPEC.md` exists, agents should read it after the mandatory `AGENTS.md` reading chain and extract durable requirements into this document and related docs.
+- If `SPEC.md` does not exist, agents should begin an interactive clarification session and write durable answers into repository documents.
+- `SPEC.md` may remain as an input artifact, but accepted project facts should not live only there if they affect implementation, architecture, UX, distribution, security, privacy, or testing.
+
 ## Project Summary
 
 - Project name: `[PROJECT_NAME]`

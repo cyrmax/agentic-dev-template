@@ -50,9 +50,73 @@ If these facts are unknown, agents must not invent them. Ask for clarification o
 
 ## Accepted Decisions
 
-No project-specific architecture decisions are accepted yet.
+Template-level decisions are accepted below. Project-specific architecture decisions are still absent until this template is instantiated for a concrete project.
 
-Add decisions below as they become real.
+### ADR-0001 Protected Core Is Immutable
+
+- ID: `ADR-0001`
+- Status: `accepted`
+- Date: `2026-04-30`
+- Context: The repository includes a protected methodological core in `docs/instruction-gentleman-v7.7.2-ultimate.md`.
+- Decision: Preserve the core file exactly and add project-specific extensions in separate documents.
+- Consequences: Agents may reference the core, but must not edit, shorten, translate in place, reformat, replace, delete, or silently upgrade it.
+- Alternatives considered: Editing the core directly for local needs; rejected because it would mix stable methodology with project-specific guidance.
+- Follow-up work: Keep supplemental rules narrow and reviewable.
+
+### ADR-0002 Repository Documents Are The Source Of Truth
+
+- ID: `ADR-0002`
+- Status: `accepted`
+- Date: `2026-04-30`
+- Context: Agent sessions may be restarted, compacted, or handed off.
+- Decision: Durable project intent, constraints, decisions, and accepted behavior must be written into repository documents.
+- Consequences: Chat history can clarify work in progress, but must not be the only record for requirements or architecture.
+- Alternatives considered: Relying on agent memory or chat context; rejected because it is fragile across sessions.
+- Follow-up work: Update relevant docs whenever behavior, workflow, architecture, distribution, security, privacy, or acceptance criteria change.
+
+### ADR-0003 Specification First Workflow
+
+- ID: `ADR-0003`
+- Status: `accepted`
+- Date: `2026-04-30`
+- Context: AI agents can overbuild or implement ambiguous requests too early.
+- Decision: Non-trivial product, API, UX, architecture, hardware, deployment, or data-model work should be clarified and specified before implementation.
+- Consequences: Feature cards and acceptance criteria are expected for meaningful changes.
+- Alternatives considered: Direct implementation from vague prompts; rejected for non-trivial work because it increases rework and hidden assumptions.
+- Follow-up work: Use `docs/features/TEMPLATE.md` or `docs/features/MINI-TEMPLATE.md` depending on change size and risk.
+
+### ADR-0004 One Feature File Per Feature
+
+- ID: `ADR-0004`
+- Status: `accepted`
+- Date: `2026-04-30`
+- Context: Feature work needs to remain independently reviewable and easy for future agents to resume.
+- Decision: Store feature cards as individual Markdown files under `docs/features/`.
+- Consequences: Feature status, scope, acceptance criteria, and revision notes stay close to each feature.
+- Alternatives considered: A single backlog file; rejected as the default because it is harder to review and more conflict-prone.
+- Follow-up work: Name feature files using `F-0001-short-title.md`.
+
+### ADR-0005 Git History Replaces A Separate Changelog
+
+- ID: `ADR-0005`
+- Status: `accepted`
+- Date: `2026-04-30`
+- Context: This template is maintained as a Git repository.
+- Decision: Do not add a separate `CHANGELOG.md` for the template. Use Git history as the change record.
+- Consequences: Commits should be meaningful enough to reconstruct template evolution.
+- Alternatives considered: Maintaining a dedicated changelog; rejected because it duplicates Git for this template.
+- Follow-up work: Reconsider only if releases or external distribution require curated release notes.
+
+### ADR-0006 Git Platform Neutrality
+
+- ID: `ADR-0006`
+- Status: `accepted`
+- Date: `2026-04-30`
+- Context: The template may be used through GitHub, GitLab, Gitea, Forgejo, Codeberg, Bitbucket, Azure DevOps, or similar platforms.
+- Decision: Keep repository structure and onboarding platform-neutral. Platform-specific differences belong in onboarding text, not in divergent template structure.
+- Consequences: The workflow assumes ordinary Git repository semantics, not one provider's proprietary feature set.
+- Alternatives considered: Optimizing the template for one forge; rejected because portability is a core use case.
+- Follow-up work: Add provider-specific notes only when they materially affect adoption.
 
 ## Rejected Directions
 

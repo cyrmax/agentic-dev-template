@@ -8,6 +8,17 @@ Agents must treat this file as the first project-level source of truth and must 
 
 This repository is a reusable documentation template. Before implementation work begins in a real project, replace the placeholders below with concrete project facts.
 
+The primary source of project identity is `docs/project-spec.md`. The summary below is duplicated only as a fast entry-point guard for agents.
+
+Current repository mode:
+
+- `template`
+
+Mode meanings:
+
+- `template`: this repository is still a reusable template. Placeholders are intentional and should be preserved where they describe facts that only a real downstream project can know.
+- `project`: this repository has been created from the template for a concrete project. Critical placeholders must be replaced with real project facts before behavior-changing implementation begins.
+
 - Project name: `[PROJECT_NAME]`
 - Product or system type: `[PRODUCT_OR_SYSTEM_TYPE]`
 - Target platforms: `[TARGET_PLATFORMS]`
@@ -19,6 +30,21 @@ This repository is a reusable documentation template. Before implementation work
 - Primary development goal: `[PRIMARY_DEVELOPMENT_GOAL]`
 
 If any placeholder is still unresolved and the answer would materially affect implementation, the agent must ask a concise clarifying question before making behavior-changing edits.
+
+## Startup Workflow For New Projects
+
+This template is intended for Git-based repository hosting and forge platforms such as GitHub, GitLab, Gitea, Forgejo, Codeberg, Bitbucket, Azure DevOps, and similar systems. Platform-specific creation steps may differ, but the repository workflow is intentionally platform-neutral.
+
+When this template is used to start a concrete project:
+
+1. Keep `AGENTS.md` as the entry point for agents.
+2. Complete the mandatory reading order below.
+3. If a root-level `SPEC.md` exists, open it after the mandatory reading order and extract project facts, requirements, constraints, and acceptance criteria into the repository documents.
+4. If no `SPEC.md` exists, start an interactive clarification session and record durable answers in the repository documents.
+5. Switch repository mode from `template` to `project` once the project identity and minimum operating constraints are known.
+6. Do not rely on chat history as the only source of project intent.
+
+Operator-facing instructions in this template are expected to be Russian by default. The language of the product UI, API messages, logs, CLI output, or code-level user messages is a project-specific decision and must be recorded in the relevant project documents.
 
 ## Core Principle
 
